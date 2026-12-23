@@ -1,0 +1,8 @@
+name = "uptimeflare"
+compatibility_date = "2025-04-02"
+compatibility_flags = [ "nodejs_compat" ]
+
+[[d1_databases]]
+binding = "UPTIMEFLARE_D1"
+database_name = "uptimeflare_d1"
+database_id = "651f337d-2e96-4434-9f0b-8bc2b0fba70e"
